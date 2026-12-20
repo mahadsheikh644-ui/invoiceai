@@ -1,0 +1,95 @@
+{
+  "office-supplies-invoice.pdf": {
+    "document_type": "invoice",
+    "vendor_name": "Karachi Office Supplies (Pvt) Ltd",
+    "vendor_tax_id": "NTN 4410982-7",
+    "customer_name": "Glow Hair & Beauty",
+    "invoice_number": "KOS-2026-0412",
+    "invoice_date": "2026-11-28",
+    "due_date": "2026-12-12",
+    "currency": "PKR",
+    "line_items": [
+      {
+        "description": "A4 copy paper, 80 gsm (ream)",
+        "quantity": 10,
+        "unit_price": 1450,
+        "amount": 14500
+      },
+      {
+        "description": "Printer toner, black",
+        "quantity": 2,
+        "unit_price": 8900,
+        "amount": 17800
+      },
+      {
+        "description": "Appointment cards (box of 500)",
+        "quantity": 3,
+        "unit_price": 2200,
+        "amount": 6600
+      }
+    ],
+    "subtotal": 38900,
+    "tax": 6613,
+    "total": 45513
+  },
+  "print-house-invoice.pdf": {
+    "document_type": "invoice",
+    "vendor_name": "Lahore Print House",
+    "vendor_tax_id": null,
+    "customer_name": "Smile Dental Clinic",
+    "invoice_number": "LPH/1187",
+    "invoice_date": "2026-12-03",
+    "due_date": null,
+    "currency": "PKR",
+    "line_items": [
+      {
+        "description": "Flyers, A5 full colour",
+        "quantity": 1000,
+        "unit_price": 12,
+        "amount": 12000
+      },
+      {
+        "description": "Roll-up banner with stand",
+        "quantity": 1,
+        "unit_price": 9500,
+        "amount": 9500
+      }
+    ],
+    "subtotal": 21500,
+    "tax": null,
+    "total": 22500
+  },
+  "cafe-receipt.png": {
+    "document_type": "receipt",
+    "vendor_name": "Chai Corner Cafe",
+    "vendor_tax_id": null,
+    "customer_name": null,
+    "invoice_number": "R-30519",
+    "invoice_date": "2026-12-15",
+    "due_date": null,
+    "currency": "PKR",
+    "line_items": [
+      {
+        "description": "Doodh patti",
+        "quantity": 4,
+        "unit_price": null,
+        "amount": 720
+      },
+      {
+        "description": "Chicken sandwich",
+        "quantity": 2,
+        "unit_price": null,
+        "amount": 1300
+      },
+      {
+        "description": "Samosa",
+        "quantity": 6,
+        "unit_price": null,
+        "amount": 540
+      }
+    ],
+    "subtotal": 2560,
+    "tax": 410,
+    "total": 2970
+  }
+}
