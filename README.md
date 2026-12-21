@@ -1,5 +1,7 @@
 # InvoiceAI
 
+[![Tests](https://github.com/mahadsheikh644-ui/invoiceai/actions/workflows/ci.yml/badge.svg)](https://github.com/mahadsheikh644-ui/invoiceai/actions/workflows/ci.yml)
+
 **Turn invoices and receipts into a spreadsheet.** Upload PDFs or phone photos of bills, and
 Claude reads the vendor, invoice number, dates, line items, tax and totals. The numbers are checked,
 you can correct anything in the table, and you download Excel or CSV for your accountant or your
