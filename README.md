@@ -90,8 +90,7 @@ The samples are made by `scripts/make_samples.py`; the businesses on them are ma
 - Possible additions: push straight into QuickBooks, Xero or Google Sheets; read invoices from an
   email inbox; group spending by vendor and month.
 
-## What I can build for you
+## Still typing invoices in by hand?
 
-**Automate your paperwork.** Invoices, receipts, purchase orders, bank statements or forms: I can
-build a tool that reads them, checks them, and puts the data where you need it (a spreadsheet, your
-accounting software, or your own database), so nobody types it in by hand again.
+I can adapt this to the paperwork you deal with, such as purchase orders, bank statements or forms, and
+send the results to a spreadsheet or database.
